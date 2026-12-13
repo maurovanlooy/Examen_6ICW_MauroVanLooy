@@ -12,6 +12,7 @@ doc["status"] = "OK";
 doc["message"] = "Examenomgeving operationeel";
 serializeJsonPretty(doc, Serial);
 Serial.println();
+Serial.println("Test");
 }
 void loop() {
 delay(1000);
