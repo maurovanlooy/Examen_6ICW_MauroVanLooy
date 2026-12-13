@@ -1,0 +1,6 @@
+# PlatformIO build-bestanden: NIET verwijderen op je laptop (offline libs!), enkel niet naar GitHub
+.pio/
+.vscode/
+.DS_Store
+# wachtwoorden NIET op GitHub
+secrets.h
